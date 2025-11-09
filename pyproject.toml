@@ -60,3 +60,10 @@ convention = "google"
 [tool.ruff.mccabe]
 max-complexity = 1
 
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.package-data]
+activities = ["data/*.csv"]
+
+
